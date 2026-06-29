@@ -1,0 +1,13 @@
+build/
+cmake-build-*/
+
+.idea/
+
+.vscode/
+
+#macos :-)
+.DS_Store
+
+*.exe
+*.out
+*.app
